@@ -1,4 +1,4 @@
-
+原始地址:https://blog.csdn.net/u010288264/article/details/52004169
 一：token的优势（此部分引自http://www.sumahe.cn/）
     1.无状态、可扩展
         在客户端存储的Tokens是无状态的，并且能够被扩展。基于这种无状态和不存储Session信息，负载负载均衡器能够将用户信息从一个服  务   传到其他服务器上。
@@ -66,3 +66,6 @@ Having our API just serve data, we can also make the design choice to serve asse
 4.服务器端采用filter过滤器校验。校验成功则返回请求数据，校验失败则返回错误码
 
 注：如果其中有错误请大家指出，希望大家共同进步
+
+引自CSDN的文章：https://blog.csdn.net/u010288264/article/details/52004169
+如作者有版权只说，联系我删除，邮箱xiangxu8381@gmail.com
