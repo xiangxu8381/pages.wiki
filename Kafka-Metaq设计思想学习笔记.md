@@ -264,7 +264,7 @@ RocketMQ的简单介绍
 下一个坑，完成对zk源码的阅读。
 
 参考
-Kafka 0.8 Documentation
-Metamorphosis WIKI
-ROCKETMQ WIKI
-分布式发布订阅消息系统 Kafka 架构设计翻译
+[Kafka 0.8 Documentation](http://kafka.apache.org/documentation.html#theconsumer)
+[Metamorphosis WIKI](https://github.com/killme2008/Metamorphosis/wiki)
+[ROCKETMQ WIKI](https://github.com/alibaba/RocketMQ/wiki)
+[分布式发布订阅消息系统 Kafka 架构设计翻译](https://www.oschina.net/translate/kafka-design)
