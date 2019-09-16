@@ -1,7 +1,8 @@
 1、配置用户名密码的时候用的明码直接解析的时候就报错
 解决方案：
 com.alibaba.druid.filter.config.ConfigTools 这个静态类里面encrypt方法加密账号密码
-不抱解密失败了
+简单地写个main函数调用就好
+不报解密失败了
 2、Caused by: java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'.
   5.7版本是：default_authentication_plugin=mysql_native_password
  8.x版本就是：default_authentication_plugin=caching_sha2_password
