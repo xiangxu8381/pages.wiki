@@ -31,7 +31,7 @@ set "JAVA_OPT=%JAVA_OPT% -cp "%CLASSPATH%""
 # 三、rocketmq插件部署
 ### 下载
 地址：https://github.com/apache/rocketmq-externals.git
-打开git工具，我本地是git bash code
+打开git工具，我本地是git bash code原生的工具
 `git clone https://github.com/apache/rocketmq-externals.git`
 ### 配置‘application.properties’
 下载完成之后，打开：E:\excalibur\rocketmq-externals\rocketmq-console\src\main\resources
